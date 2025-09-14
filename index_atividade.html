@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade do luis </title>
+    <style>
+        body{
+            color: #f0f0f0;
+            background-color: #051d28;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        h1{
+            text-align: center;
+            background-color: #092938;
+            font-size: arial; 
+        }
+        li {
+            text-align: left;
+            padding: 5px;
+            margin: 2px;
+            background-color: #0a364a;
+            border-radius: 3px;
+        }
+        input{
+            padding: 10px;
+            background-color: #f4f5d0;
+            border: none;
+            margin: 25 px;
+        }
+        button{
+            text-align: center;
+            border: #0a364a;
+            margin: 0px;
+            height: 35px;
+            text-transform: capitalize;
+            background-color: #f4f5d0;
+        }
+        .quadro-do-cep{
+            background-color: #092938;
+            padding: 2px;
+            margin: 15px 0px;
+        }
+
+        </style>
+</head>
+<body>
+    <h1>Consulta de CEP</h1>
+    <div class ="Consulta de ceps" >
+        <input type="text" id="cepInput" placeholder="Digite o CEP">
+        <button type="button" id= "buscarBtn"> Buscar Cep</button>
+    </div>
+    <div>
+        <ul id="listaCeps"></ul>
+    </div>
+
+    <script src= "code_luis_atividade.js"> </script>
+</body>
+</html>
